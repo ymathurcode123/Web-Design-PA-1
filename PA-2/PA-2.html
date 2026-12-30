@@ -1,0 +1,78 @@
+<html>
+    <title>Online Book Store</title>
+    <link rel="spreadsheet" href="style.css"></link>
+
+    <style>
+        .container h2{
+            display:grid;
+            gap:20px;
+
+        }
+        .container h2{
+          background-color:orange;  
+          margin: 0;
+          padding: 0;
+          text-align:center;
+        }
+        .card{
+            background-color:#791616;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px;
+        }
+        .card h3{
+            color:white;
+            margin:10px;
+        }
+        .card h4{
+            color:white;
+        }
+
+        @media(min-width:992px){
+            .container{
+                grid-template-columns: repeat(3,1fr);
+                
+            }
+        
+        @media(min-width:601px){
+            grid-template-columns:repeat(2, 1fr);
+            
+        }
+        }
+    </style>
+<body>
+    <div class="container">
+        <h2>Online Book Store</h2>
+        <div class="card">
+            <h3>Python</h3>
+            <h4> Rs.90</h4>
+        </div>
+
+        <div class="card">
+            <h3>Java</h3>
+            <h4>Rs.60</h4>
+        </div>
+
+        <div class="card">
+            <h3>Web Design</h3>
+            <h4>Rs.70</h4>
+        </div>
+
+        <div class="card">
+            <h3>Maths</h3>
+            <h4>Rs.150</h4>
+        </div>  
+        <div class="card">
+            <h3>CS</h3>
+            <h4>Rs.95</h4>
+        </div>
+
+        <div class="card">
+            <h3>Mechanical</h3>
+            <h4>Rs.65</h4>
+        </div>
+    </div>
+</body>
+</html>
